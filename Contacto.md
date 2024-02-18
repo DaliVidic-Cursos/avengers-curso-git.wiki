@@ -1,2 +1,2 @@
 # Contacto
-Dali Vidic Curso git
+[Escribame aqui](Contacto)
