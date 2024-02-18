@@ -1,3 +1,3 @@
-# Header
-## Body
- ### Footer
+# Home
+## [Instalaciones](Instalaciones)
+### [Contacto](Contacto)
